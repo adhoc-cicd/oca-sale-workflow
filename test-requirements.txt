@@ -1,1 +1,2 @@
 odoo-addon-product_customerinfo @ git+https://github.com/OCA/product-attribute.git@refs/pull/2458/head#subdirectory=product_customerinfo
+odoo-addon-product_secondary_unit @ git+https://github.com/OCA/product-attribute.git@refs/pull/2491/head#subdirectory=product_secondary_unit
